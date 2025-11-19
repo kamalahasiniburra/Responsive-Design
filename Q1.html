@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Cards Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            padding: 20px;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .card-title {
+            font-size: 1.25em;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .card-price {
+            font-size: 1.25em;
+            font-weight: bold;
+            color: #ff9900; 
+        }
+
+        .card-details {
+            font-size: 0.9em;
+            color: #666;
+            line-height: 1.4;
+        }
+        .card > p {
+            margin-top: 10px;
+        }
+        @media (max-width: 1024px) {
+            .card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <ul class="card-grid">
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Cappuccino</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Americano</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Espresso</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Macchiato</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Mocha</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Coffee Latte</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Piccolo Latte</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Ristretto</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+            <li class="card">
+                <div class="card-header">
+                    <span class="card-title">Affogato</span>
+                    <span class="card-price">$49</span>
+                </div>
+                <p class="card-details">Usage of the internet is becoming more common due to rapid advance.</p>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
